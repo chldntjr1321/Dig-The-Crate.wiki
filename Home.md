@@ -1,5 +1,14 @@
 Welcome to the Dig-The-Crate wiki!
 
+## Layout
+- [01 - 라우팅 설정](Layout/01-라우팅-설정)
+- [02 - 헤더 컴포넌트 구현](Layout/02-헤더-컴포넌트-구현)
+- [31 - Header sticky 전환 및 UI 개선](Layout/31-Header-sticky-전환-및-UI-개선)
+
+## Main
+- [06 - 메인 페이지 UI 구현](Main/06-메인-페이지-UI-구현)
+- [29 - MainPage 목업 폴백 및 스크롤 버그 수정](Main/29-MainPage-목업-폴백-및-스크롤-버그-수정)
+
 ## Auth
 - [03 - 로그인 UI 구현](Auth/03-로그인-UI-구현)
 - [04 - 회원가입 UI 구현](Auth/04-회원가입-UI-구현)
@@ -17,12 +26,3 @@ Welcome to the Dig-The-Crate wiki!
 - [07 - 컬렉션 조회 기능 연동](Collection/07-컬렉션-조회-기능-연동)
 - [08 - 컬렉션 삭제 기능 구현](Collection/08-컬렉션-삭제-기능-구현)
 - [11 - 컬렉션 추가 기능 구현](Collection/11-컬렉션-추가-기능-구현)
-
-## Main
-- [06 - 메인 페이지 UI 구현](Main/06-메인-페이지-UI-구현)
-- [29 - MainPage 목업 폴백 및 스크롤 버그 수정](Main/29-MainPage-목업-폴백-및-스크롤-버그-수정)
-
-## Layout
-- [01 - 라우팅 설정](Layout/01-라우팅-설정)
-- [02 - 헤더 컴포넌트 구현](Layout/02-헤더-컴포넌트-구현)
-- [31 - Header sticky 전환 및 UI 개선](Layout/31-Header-sticky-전환-및-UI-개선)
