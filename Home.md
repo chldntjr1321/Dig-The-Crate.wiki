@@ -35,3 +35,4 @@ Welcome to the Dig-The-Crate wiki!
 - [44 - LP 플레이어 UI + 애니메이션 최적화](44-LP-플레이어-UI-및-애니메이션-최적화)
 - [55 - 미니 플레이어 이전/다음 곡 이동 (재생 큐)](55-미니-플레이어-이전-다음-곡-이동-재생-큐)
 - [45 - Web Worker + Canvas 앨범 커버 색상 추출](45-Web-Worker-Canvas-앨범-커버-색상-추출)
+- [66 - CSP media-src 누락으로 iTunes 미리듣기 재생 불가 수정](66-CSP-media-src-미리듣기-재생-불가-수정)
