@@ -41,3 +41,4 @@ Welcome to the Dig-The-Crate wiki!
 - [66 - CSP media-src 누락으로 iTunes 미리듣기 재생 불가 수정](66-CSP-media-src-미리듣기-재생-불가-수정)
 - [71 - 앨범 모달 트랙리스트/색상 그라데이션 표시 타이밍 동기화](71-앨범-모달-트랙리스트-색상-타이밍-동기화)
 - [57 - iTunes 미리듣기 매칭 정확도 개선 + 앨범 전곡 재생](57-iTunes-미리듣기-매칭-정확도-개선-앨범-전곡-재생)
+- [78 - PlayerContext를 Zustand 스토어로 교체](78-PlayerContext를-Zustand-스토어로-교체)
